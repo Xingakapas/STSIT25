@@ -34,7 +34,7 @@ class LoginPage extends StatelessWidget {
         padding: const EdgeInsets.all(20.0),
         child: Column(
           children: [
-            // Input Username
+            
             const TextField(
               decoration: InputDecoration(
                 labelText: 'Username',
@@ -44,7 +44,7 @@ class LoginPage extends StatelessWidget {
             
             const SizedBox(height: 20),
             
-            // Input Password
+            
             const TextField(
               decoration: InputDecoration(
                 labelText: 'Password',
@@ -54,7 +54,7 @@ class LoginPage extends StatelessWidget {
             
             const SizedBox(height: 30),
             
-            // Tombol Login
+            
             ElevatedButton(
               onPressed: () {
                 print('Tombol login ditekan');
